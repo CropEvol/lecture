@@ -51,8 +51,8 @@
 |03| ゲノム解析(1) ゲノムアセンブル | 10月27日 | [テキスト](https://colab.research.google.com/github/CropEvol/lecture/blob/master/textbook_2026/Genome_assemble.ipynb)<br>[課題](https://lms.gakusei.kyoto-u.ac.jp/x/jej0sm) | [Q&A](https://github.com/CropEvol/lecture/blob/master/textbook_2026/261027_QA.md) |
 |04| ゲノム解析(2) リードアライメント、SNP検出 | 11月10日 | [テキスト](https://colab.research.google.com/github/CropEvol/lecture/blob/master/textbook_2026/Read_alignment.ipynb)<br>[課題](https://lms.gakusei.kyoto-u.ac.jp/x/jej0sm) | [Q&A](https://github.com/CropEvol/lecture/blob/master/textbook_2026/261110_QA.md) |
 |05| ゲノム解析(3) QTL-seq解析 | 11月17日 | [テキスト](https://colab.research.google.com/github/CropEvol/lecture/blob/master/textbook_2026/QTLseq.ipynb)<br>[課題](https://lms.gakusei.kyoto-u.ac.jp/x/jej0sm) | [Q&A](https://github.com/CropEvol/lecture/blob/master/textbook_2026/261117_QA.md) |
-|06| GWAS・QTL解析の基礎 | 12月1日 | [テキスト](https://colab.research.google.com/github/CropEvol/lecture/blob/master/textbook_2026/GWAS.ipynb)<br>[課題](https://lms.gakusei.kyoto-u.ac.jp/x/jej0sm) |  |
-|07| Genomic Prediction (1)| 12月8日 | テキスト<br>課題 |  |
+|06| GWAS・QTL解析の基礎 | 12月1日 | [テキスト](https://colab.research.google.com/github/CropEvol/lecture/blob/master/textbook_2026/GWAS.ipynb)<br>[課題](https://lms.gakusei.kyoto-u.ac.jp/x/jej0sm) | [Q&A](https://github.com/CropEvol/lecture/blob/master/textbook_2026/261201_QA.md) |
+|07| Genomic Prediction (1)| 12月8日 | [テキスト](https://colab.research.google.com/github/CropEvol/lecture/blob/master/textbook_2026/GenomicPrediction_1.ipynb)<br>[課題](https://lms.gakusei.kyoto-u.ac.jp/x/jej0sm) |  |
 |08| Genomic Prediction (2) | 12月15日 | テキスト<br>課題 |  |
 |09| RNA-seq (1) | 12月22日 | テキスト<br>課題 |  |
 |10| RNA-seq (2) | 1月5日 | テキスト<br>課題 |  |
